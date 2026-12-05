@@ -1,0 +1,1 @@
+function i(e){let t=(e??``).replace(/[^\d+]/g,``);return t.startsWith(`+20`)?t=t.slice(3):t.startsWith(`0020`)?t=t.slice(4):t.startsWith(`20`)&&t.length===12&&(t=t.slice(2)),t.startsWith(`0`)&&(t=t.slice(1)),/^1[0125]\d{8}$/.test(t)?`+20`+t:null}export{i as t};

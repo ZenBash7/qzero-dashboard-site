@@ -1,0 +1,1 @@
+import{Gt as Z,br as m,p as Bt,yr as l}from"./chunk-_PTwFXPC.js";var c=class i{clinic=Bt(null);register(e){this.clinic.set(m(l({},e),{status:`review`}))}static ɵfac=function(o){return new(o||i)};static ɵprov=Z({token:i,factory:i.ɵfac,providedIn:`root`})};export{c as t};
